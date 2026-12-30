@@ -1,0 +1,746 @@
+{
+    "schemaVersion":  "1.0.0",
+    "brand":  "Seal Pipeline Tools",
+    "publisher":  "Seal Tools",
+    "version":  "1.0.0",
+    "updatedDate":  "2026-12-30",
+    "catalogHubUrl":  "https://richdaddycruise.github.io/seal-pipeline-tools/",
+    "githubProfileUrl":  "https://github.com/richdaddycruise",
+    "totals":  {
+                   "products":  12,
+                   "ue5Plugins":  8,
+                   "unityPackages":  4,
+                   "megaBundles":  2,
+                   "staticRules":  250,
+                   "safeAutoFixes":  57,
+                   "automatedTests":  366,
+                   "ue5Tests":  199,
+                   "unityTests":  167
+               },
+    "products":  [
+                     {
+                         "id":  "ue5-preflight-build-doctor",
+                         "code":  "PBD-UE5",
+                         "engine":  "UE5",
+                         "engineLabel":  "Unreal Engine 5.4 - 5.9",
+                         "category":  "Build \u0026 Asset Hygiene",
+                         "accent":  "#38bdf8",
+                         "accentSecondary":  "#34d399",
+                         "title":  "Preflight Build \u0026 Asset Doctor",
+                         "shortTitle":  "Preflight Build \u0026 Asset Doctor",
+                         "tagline":  "42-rule UE5 pre-cook static auditor, two-phase undoable auto-fix engine, Slate diagnostics dashboard, and headless SARIF 2.1.0 CI/CD gate.",
+                         "personalPrice":  29.99,
+                         "studioProPrice":  119.99,
+                         "rulesCount":  42,
+                         "ruleRange":  "PBD-PKG / BP / GFX / DATA / LVL / ORG (42 Rules)",
+                         "autoFixCount":  8,
+                         "testsCount":  20,
+                         "verifyBadge":  "UE 5.9.0 -StrictIncludes | 20/20 Automation Tests",
+                         "compilerBadge":  "UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "20/20 UE 5.9.0 Automation Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (100% Editor-Only)",
+                         "editorMenu":  "Tools -\u003e Preflight Build \u0026 Asset Doctor",
+                         "cliCommand":  "UnrealEditor-Cmd.exe MyProject.uproject -run=PreflightAudit -Profile=StrictStudioCI -FailOn=Error -Format=All -Out=Saved/Preflight",
+                         "docsUrl":  "https://richdaddycruise.github.io/preflight-build-doctor-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/preflight-build-doctor-docs/issues",
+                         "seoTags":  [
+                                         "unreal-engine-5",
+                                         "ue5-plugin",
+                                         "build-validation",
+                                         "static-analysis",
+                                         "sarif",
+                                         "ci-cd",
+                                         "blueprint-audit",
+                                         "editor-tools"
+                                     ],
+                         "highlights":  [
+                                            "42 static audit rules across Packaging, Blueprint, Graphics, Data, Level, and Hygiene domains",
+                                            "8 safe two-phase undoable Auto-Fixes (orphan redirectors, unused Actor tick, NeverStream/MipMaps/sRGB, naming)",
+                                            "Iterative 3-color DFS circular hard-dependency cycle detector (zero recursion stack overflow on 5,000+ chains)",
+                                            "Headless -run=PreflightAudit Commandlet with exit codes 0/1/2 and GitHub Code Scanning SARIF 2.1.0"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "PreflightBuildDoctor_FabSubmission_v1.0.0.zip",
+                                                      "format":  "UE5 C++ Editor Plugin Source Archive",
+                                                      "sizeBytes":  173625,
+                                                      "sha256":  "4AD6DB142C3DAAD52FE1B51B11B5230BC94707445A93CFE0AADD5607261280CA"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "ue5-schematable-pro",
+                         "code":  "STP-UE5",
+                         "engine":  "UE5",
+                         "engineLabel":  "Unreal Engine 5.4 - 5.9",
+                         "category":  "Data \u0026 Game Balance",
+                         "accent":  "#34d399",
+                         "accentSecondary":  "#38bdf8",
+                         "title":  "SchemaTable Pro (UE5)",
+                         "shortTitle":  "SchemaTable Pro",
+                         "tagline":  "Zero-DLL native .xlsx/.csv/.json hot-reload importer, 16-rule cross-table \u0026 GameplayTag validator, visual .uasset balance diff engine, and SARIF 2.1.0 CI gate.",
+                         "personalPrice":  39.99,
+                         "studioProPrice":  149.99,
+                         "rulesCount":  16,
+                         "ruleRange":  "STP-001..STP-016",
+                         "autoFixCount":  4,
+                         "testsCount":  25,
+                         "verifyBadge":  "UE 5.9.0 -StrictIncludes | 25/25 Automation Tests",
+                         "compilerBadge":  "UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "25/25 UE 5.9.0 Automation Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (100% Editor-Only)",
+                         "editorMenu":  "Tools -\u003e SchemaTable Pro",
+                         "cliCommand":  "UnrealEditor-Cmd.exe MyProject.uproject -run=SchemaTableAudit -Path=/Game -FailOn=Error -ExportSarif=Saved/CI/SchemaAudit.sarif -ExportHtml=Saved/CI/SchemaAudit.html",
+                         "docsUrl":  "https://richdaddycruise.github.io/schematable-pro-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/schematable-pro-docs/issues",
+                         "seoTags":  [
+                                         "unreal-engine-5",
+                                         "datatable",
+                                         "xlsx-importer",
+                                         "game-balance",
+                                         "gameplaytags",
+                                         "sarif",
+                                         "ci-cd",
+                                         "editor-plugin"
+                                     ],
+                         "highlights":  [
+                                            "Zero-dependency C++ OOXML .xlsx, RFC-4180 .csv, and .json live hot-reload importer (no Excel or third-party DLLs)",
+                                            "16 industrial rules covering primary keys, nested USTRUCT foreign keys, cyclic FK graphs, GameplayTags, and loot weights",
+                                            "4 composed atomic undoable Auto-Fixes preserving FText localization identity and TEnumAsByte bounds",
+                                            "Visual cell-by-cell .uasset balance diff against JSON snapshots or Git HEAD with numeric delta % patch notes"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "SchemaTablePro_FabSubmission_v1.0.0.zip",
+                                                      "format":  "UE5 C++ Editor Plugin Source Archive",
+                                                      "sizeBytes":  161320,
+                                                      "sha256":  "455EB420CA98C76F3107DEA123EFE5CB2F6E31FE1E326A0CDACDCA4C908AA2AB"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "ue5-gas-inspector-studio",
+                         "code":  "GAS-UE5",
+                         "engine":  "UE5",
+                         "engineLabel":  "Unreal Engine 5.4 - 5.9",
+                         "category":  "Combat \u0026 Gameplay Systems",
+                         "accent":  "#f59e0b",
+                         "accentSecondary":  "#ef4444",
+                         "title":  "GAS Inspector \u0026 Tag Audit Studio",
+                         "shortTitle":  "GAS Inspector \u0026 Tag Audit Studio",
+                         "tagline":  "Zero-intrusion Gameplay Ability System (GAS) 20-rule static auditor, Tag \u0026 Cue reverse-dependency explorer, Live PIE attribute timeline, and SARIF 2.1.0 CI gate.",
+                         "personalPrice":  44.99,
+                         "studioProPrice":  159.99,
+                         "rulesCount":  20,
+                         "ruleRange":  "GAS-001..GAS-020",
+                         "autoFixCount":  4,
+                         "testsCount":  20,
+                         "verifyBadge":  "UE 5.9.0 -StrictIncludes | 20/20 Automation Tests",
+                         "compilerBadge":  "UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "20/20 UE 5.9.0 Automation Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (100% Editor-Only)",
+                         "editorMenu":  "Tools -\u003e GAS Inspector \u0026 Tag Audit Studio",
+                         "cliCommand":  "UnrealEditor-Cmd.exe MyProject.uproject -run=GASAudit -Path=/Game -Profile=Strict -FailOn=Error -ExportSarif=Saved/CI/GASAudit.sarif -ExportHtml=Saved/CI/GASAudit.html",
+                         "docsUrl":  "https://richdaddycruise.github.io/gas-inspector-studio-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/gas-inspector-studio-docs/issues",
+                         "seoTags":  [
+                                         "unreal-engine-5",
+                                         "gameplay-ability-system",
+                                         "gas",
+                                         "gameplaytags",
+                                         "multiplayer",
+                                         "sarif",
+                                         "static-analysis",
+                                         "editor-tools"
+                                     ],
+                         "highlights":  [
+                                            "Zero changes required to UAbilitySystemComponent, UAttributeSet, or ACharacter runtime classes",
+                                            "20 GAS rules catching Instant Cooldown bugs, tag self-deadlocks, missing EndAbility paths, and broken CurveTables",
+                                            "4 undoable Auto-Fixes + instant GameplayTag \u0026 GameplayCueNotify reverse-dependency explorer",
+                                            "Live PIE ASC debugger \u0026 ring-buffered Attribute Provenance Timeline with HTML/JSON export"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "GASInspectorStudio_FabSubmission_v1.0.0.zip",
+                                                      "format":  "UE5 C++ Editor Plugin Source Archive",
+                                                      "sizeBytes":  134572,
+                                                      "sha256":  "787D13602DEFCA1FB2EADBDED65697F876C7EC7CD78832F8DCB1BECF035E0894"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "ue5-commonui-input-doctor",
+                         "code":  "CUI-UE5",
+                         "engine":  "UE5",
+                         "engineLabel":  "Unreal Engine 5.4 - 5.9",
+                         "category":  "UI \u0026 Cross-Platform Input",
+                         "accent":  "#818cf8",
+                         "accentSecondary":  "#38bdf8",
+                         "title":  "CommonUI \u0026 Enhanced Input Doctor",
+                         "shortTitle":  "CommonUI \u0026 Enhanced Input Doctor",
+                         "tagline":  "18-rule cross-platform CommonUI \u0026 Enhanced Input static auditor, IMC key conflict \u0026 console glyph matrix, Live PIE focus tracer, and SARIF 2.1.0 CI gate.",
+                         "personalPrice":  34.99,
+                         "studioProPrice":  129.99,
+                         "rulesCount":  18,
+                         "ruleRange":  "CUI-001..CUI-018",
+                         "autoFixCount":  4,
+                         "testsCount":  28,
+                         "verifyBadge":  "UE 5.9.0 -StrictIncludes | 28/28 Automation Tests",
+                         "compilerBadge":  "UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "28/28 UE 5.9.0 Automation Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (100% Editor-Only)",
+                         "editorMenu":  "Tools -\u003e CommonUI \u0026 Enhanced Input Doctor",
+                         "cliCommand":  "UnrealEditor-Cmd.exe MyProject.uproject -run=CommonUIAudit -Path=/Game -Profile=Strict -FailOn=Error -ExportSarif=Saved/CI/CommonUI.sarif -ExportHtml=Saved/CI/CommonUI.html",
+                         "docsUrl":  "https://richdaddycruise.github.io/commonui-input-doctor-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/commonui-input-doctor-docs/issues",
+                         "seoTags":  [
+                                         "unreal-engine-5",
+                                         "commonui",
+                                         "enhanced-input",
+                                         "gamepad",
+                                         "console-ui",
+                                         "sarif",
+                                         "ci-cd",
+                                         "editor-plugin"
+                                     ],
+                         "highlights":  [
+                                            "18 static rules catching missing CommonGameViewportClient, D-pad focus traps, back-key deadlocks, and stick-drift hazards",
+                                            "Chord- and InputModeQueryOverride-aware intra-IMC and cross-IMC key collision \u0026 Xbox/PS/Switch/KBM glyph matrix",
+                                            "4 safe undoable Auto-Fixes (DefaultEngine.ini viewport setup, CommonButton focusability, IMC nulls, analog DeadZones)",
+                                            "Zero-intrusion Live PIE Focus \u0026 Input Tracer recording focus transitions and active CommonActivatableWidget stacks"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "CommonUIInputDoctor_FabSubmission_v1.0.0.zip",
+                                                      "format":  "UE5 C++ Editor Plugin Source Archive",
+                                                      "sizeBytes":  122928,
+                                                      "sha256":  "E9E108AE74BF0D5D52481A983A679D96282EE03D496486B819EEEA47FCD49131"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "ue5-netrep-bandwidth-auditor",
+                         "code":  "NET-UE5",
+                         "engine":  "UE5",
+                         "engineLabel":  "Unreal Engine 5.4 - 5.9",
+                         "category":  "Multiplayer \u0026 Networking",
+                         "accent":  "#22d3ee",
+                         "accentSecondary":  "#818cf8",
+                         "title":  "NetRep \u0026 Bandwidth Auditor",
+                         "shortTitle":  "NetRep \u0026 Bandwidth Auditor",
+                         "tagline":  "20-rule UE5 multiplayer replication \u0026 RPC safety auditor, deterministic RepLayout wire-byte estimator, live Multi-PIE NetDriver profiler, and SARIF 2.1.0 CI gate.",
+                         "personalPrice":  49.99,
+                         "studioProPrice":  169.99,
+                         "rulesCount":  20,
+                         "ruleRange":  "NET-001..NET-020",
+                         "autoFixCount":  4,
+                         "testsCount":  25,
+                         "verifyBadge":  "UE 5.9.0 -StrictIncludes | 25/25 Automation Tests",
+                         "compilerBadge":  "UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "25/25 UE 5.9.0 Automation Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (100% Editor-Only)",
+                         "editorMenu":  "Tools -\u003e NetRep \u0026 Bandwidth Auditor",
+                         "cliCommand":  "UnrealEditor-Cmd.exe MyProject.uproject -run=NetRepAudit -Path=/Game -Profile=Strict -FailOn=Error -Format=html,json,sarif -Out=Saved/CI/NetRep",
+                         "docsUrl":  "https://richdaddycruise.github.io/netrep-bandwidth-auditor-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/netrep-bandwidth-auditor-docs/issues",
+                         "seoTags":  [
+                                         "unreal-engine-5",
+                                         "multiplayer",
+                                         "replication",
+                                         "networking",
+                                         "bandwidth-profiler",
+                                         "rpc",
+                                         "sarif",
+                                         "editor-tools"
+                                     ],
+                         "highlights":  [
+                                            "20 replication \u0026 RPC rules catching Event Tick -\u003e RPC chains, Reliable NetMulticast overflows, plain TArrays, and bAlwaysRelevant bloat",
+                                            "Deterministic RepLayout wire-byte estimator ranking replicated Blueprints and C++ classes by worst-case Bytes/Sec \u0026 PushModel %",
+                                            "Live Multi-PIE NetDriver \u0026 ActorChannel profiler across Dedicated/Listen Server and Client worlds",
+                                            "4 atomic undoable Auto-Fixes + headless -run=NetRepAudit CI gate with CompetitiveFPS \u0026 CoopRPG presets"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "NetRepBandwidthAuditor_FabSubmission_v1.0.0.zip",
+                                                      "format":  "UE5 C++ Editor Plugin Source Archive",
+                                                      "sizeBytes":  141092,
+                                                      "sha256":  "8368DD1A298149B1F596C10FF6AA1AE0C0DA557D456015F206D8F70C2BBC2843"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "ue5-statetree-inspector-pro",
+                         "code":  "STA-UE5",
+                         "engine":  "UE5",
+                         "engineLabel":  "Unreal Engine 5.4 - 5.9",
+                         "category":  "AI \u0026 State Machines",
+                         "accent":  "#a78bfa",
+                         "accentSecondary":  "#34d399",
+                         "title":  "StateTree \u0026 AI Inspector Pro",
+                         "shortTitle":  "StateTree \u0026 AI Inspector Pro",
+                         "tagline":  "18-rule UE5 StateTree static auditor, 4 atomic undoable auto-fixes, interactive SVG Linked-Asset Topology DAG exporter, Live PIE thrash timeline, and SARIF 2.1.0 CI.",
+                         "personalPrice":  39.99,
+                         "studioProPrice":  149.99,
+                         "rulesCount":  18,
+                         "ruleRange":  "STA-001..STA-018",
+                         "autoFixCount":  4,
+                         "testsCount":  27,
+                         "verifyBadge":  "UE 5.9.0 -StrictIncludes | 27/27 Automation Tests",
+                         "compilerBadge":  "UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "27/27 UE 5.9.0 Automation Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (100% Editor-Only)",
+                         "editorMenu":  "Tools -\u003e StateTree \u0026 AI Inspector Pro",
+                         "cliCommand":  "UnrealEditor-Cmd.exe MyProject.uproject -run=StateTreeAudit -Path=/Game -Profile=CI -Format=HTML,JSON,SARIF,Topology -Out=Saved/CI/StateTree -FailOn=Error",
+                         "docsUrl":  "https://richdaddycruise.github.io/statetree-inspector-pro-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/statetree-inspector-pro-docs/issues",
+                         "seoTags":  [
+                                         "unreal-engine-5",
+                                         "statetree",
+                                         "game-ai",
+                                         "behavior-tree",
+                                         "static-analysis",
+                                         "sarif",
+                                         "ci-cd",
+                                         "editor-plugin"
+                                     ],
+                         "highlights":  [
+                                            "18 StateTree rules catching broken property bindings, zero-delay transition loops, dead states, and 3-color DFS cyclic LinkedAssets",
+                                            "4 atomic undoable Auto-Fixes inside a single outer FScopedTransaction with cooked/read-only package guards",
+                                            "Interactive offline HTML SVG Linked-Asset Topology DAG \u0026 state hierarchy exporter",
+                                            "Zero-intrusion Live PIE StateTreeComponent transition monitor \u0026 rapid ping-pong thrash detector"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "StateTreeInspectorPro_FabSubmission_v1.0.0.zip",
+                                                      "format":  "UE5 C++ Editor Plugin Source Archive",
+                                                      "sizeBytes":  106562,
+                                                      "sha256":  "E6130FD2A1B4A11AE65B506946232CA276A4575AA4DB90472982B1E93E143FD1"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "ue5-pcg-world-perf-guard",
+                         "code":  "PWG-UE5",
+                         "engine":  "UE5",
+                         "engineLabel":  "Unreal Engine 5.4 - 5.9",
+                         "category":  "World \u0026 Frame-Budget Performance",
+                         "accent":  "#10b981",
+                         "accentSecondary":  "#fbbf24",
+                         "title":  "PCG \u0026 World Perf Guard",
+                         "shortTitle":  "PCG \u0026 World Perf Guard",
+                         "tagline":  "18-rule UE5 PCG graph, World Partition, Nanite/Lumen \u0026 Niagara static auditor, 4 undoable auto-fixes, pure C++ CSV Profiler frame-budget analyzer, and SARIF 2.1.0 CI gate.",
+                         "personalPrice":  39.99,
+                         "studioProPrice":  149.99,
+                         "rulesCount":  18,
+                         "ruleRange":  "PWG-001..PWG-018",
+                         "autoFixCount":  4,
+                         "testsCount":  26,
+                         "verifyBadge":  "UE 5.9.0 -StrictIncludes | 26/26 Automation Tests",
+                         "compilerBadge":  "UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "26/26 UE 5.9.0 Automation Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (100% Editor-Only)",
+                         "editorMenu":  "Tools -\u003e PCG \u0026 World Perf Guard",
+                         "cliCommand":  "UnrealEditor-Cmd.exe MyProject.uproject -run=PCGPerfAudit -Path=/Game -Profile=CI -TargetFPS=60 -Format=HTML,JSON,SARIF -Out=Saved/CI/PCGPerf -FailOn=Error",
+                         "docsUrl":  "https://richdaddycruise.github.io/pcg-world-perf-guard-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/pcg-world-perf-guard-docs/issues",
+                         "seoTags":  [
+                                         "unreal-engine-5",
+                                         "pcg",
+                                         "world-partition",
+                                         "nanite",
+                                         "lumen",
+                                         "niagara",
+                                         "csv-profiler",
+                                         "performance"
+                                     ],
+                         "highlights":  [
+                                            "18 open-world performance rules auditing PCG subgraphs/spawners, Masked+WPO Nanite overdraw, World Partition streaming, and Niagara bounds",
+                                            "4 atomic undoable Auto-Fixes (eligible Nanite enablement, Niagara FixedBounds, PCG null pruning \u0026 clutter collision/partitioning)",
+                                            "Built-in C++ CsvProfiler frame-budget analyzer computing p50/p95/p99/max spikes against 30/60/120 FPS targets",
+                                            "Headless -run=PCGPerfAudit CI gate failing builds automatically when static errors or p95 frame budgets breach thresholds"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "PCGWorldPerfGuard_FabSubmission_v1.0.0.zip",
+                                                      "format":  "UE5 C++ Editor Plugin Source Archive",
+                                                      "sizeBytes":  122691,
+                                                      "sha256":  "E3FD336316388D579F5E2497E4682EB22F0BFCE4827E94F0B77589F3F0479A07"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "ue5-polyglot-game-loc-studio",
+                         "code":  "PGL-UE5",
+                         "engine":  "UE5",
+                         "engineLabel":  "Unreal Engine 5.4 - 5.9",
+                         "category":  "Localization \u0026 LQA",
+                         "accent":  "#f472b6",
+                         "accentSecondary":  "#38bdf8",
+                         "title":  "Polyglot Game Loc Studio (UE5)",
+                         "shortTitle":  "Polyglot Game Loc Studio",
+                         "tagline":  "18-rule UE5 localization QA \u0026 UMG German/Russian/CJK overflow heatmap, deterministic Pseudo-Localization, glossary-locked BYOK refiner, and SARIF 2.1.0 CI gate.",
+                         "personalPrice":  29.99,
+                         "studioProPrice":  119.99,
+                         "rulesCount":  18,
+                         "ruleRange":  "PGL-001..PGL-018",
+                         "autoFixCount":  4,
+                         "testsCount":  28,
+                         "verifyBadge":  "UE 5.9.0 -StrictIncludes | 28/28 Automation Tests",
+                         "compilerBadge":  "UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "28/28 UE 5.9.0 Automation Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (100% Editor-Only)",
+                         "editorMenu":  "Tools -\u003e Polyglot Game Loc Studio",
+                         "cliCommand":  "UnrealEditor-Cmd.exe MyProject.uproject -run=PolyglotLocAudit -Path=/Game -Profile=CI -Format=HTML,JSON,SARIF,PseudoPO -Out=Saved/CI/Polyglot -FailOn=Error",
+                         "docsUrl":  "https://richdaddycruise.github.io/polyglot-game-loc-studio-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/polyglot-game-loc-studio-docs/issues",
+                         "seoTags":  [
+                                         "unreal-engine-5",
+                                         "localization",
+                                         "i18n",
+                                         "l10n",
+                                         "umg",
+                                         "pseudolocalization",
+                                         "lqa",
+                                         "sarif"
+                                     ],
+                         "highlights":  [
+                                            "18 LQA rules catching unkeyed UMG literals, {placeholder} mismatches, broken \u003cRichText\u003e tags, and locked IP glossary drift",
+                                            "UMG expansion overflow heatmap measuring horizontal DE/RU clip and vertical CJK/AR/TH clip (with -nullrhi headless fallback)",
+                                            "Deterministic Pseudo-Localization (.po \u0026 StringTable .csv) + zero-secret BYOK glossary-locked LLM refiner",
+                                            "4 atomic undoable Auto-Fixes + headless -run=PolyglotLocAudit SARIF 2.1.0 CI Commandlet"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "PolyglotGameLocStudio_FabSubmission_v1.0.0.zip",
+                                                      "format":  "UE5 C++ Editor Plugin Source Archive",
+                                                      "sizeBytes":  133431,
+                                                      "sha256":  "6A1C0DF7F2DB2E79D0B6C172EAC86EBB165AC9662E20C546869E16AD4BBECBFD"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "unity-polyglot-loc-studio",
+                         "code":  "UPL-UNITY",
+                         "engine":  "Unity",
+                         "engineLabel":  "Unity 2021.3 LTS - Unity 6",
+                         "category":  "Localization \u0026 LQA",
+                         "accent":  "#f472b6",
+                         "accentSecondary":  "#a78bfa",
+                         "title":  "Polyglot Game Loc Studio (Unity)",
+                         "shortTitle":  "Polyglot Game Loc Studio",
+                         "tagline":  "Zero-DLL pure Editor-only Unity localization QA workstation: 20 static rules, CJK/DE pixel-width overflow estimator, 6 reversible auto-fixes, pseudo-loc, and SARIF 2.1.0 CI.",
+                         "personalPrice":  39.99,
+                         "studioProPrice":  119.99,
+                         "rulesCount":  20,
+                         "ruleRange":  "UPL-001..UPL-020",
+                         "autoFixCount":  6,
+                         "testsCount":  44,
+                         "verifyBadge":  "Roslyn -warnaserror+ | 44/44 Unit Tests",
+                         "compilerBadge":  "Roslyn csc.exe -langversion:9.0 -warnaserror+ (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "44/44 Executable Roslyn Unit Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (Pure Editor-Only Assembly)",
+                         "editorMenu":  "Tools \u003e SealTools \u003e Polyglot Game Loc Studio",
+                         "cliCommand":  "Unity -batchmode -quit -projectPath . -executeMethod SealTools.PolyglotLocStudio.Editor.PolyglotLocBatchRunner.RunFromCommandLine -polyglotScanDir Assets -polyglotOutDir Build/LocAudit",
+                         "docsUrl":  "https://richdaddycruise.github.io/unity-polyglot-loc-studio-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/unity-polyglot-loc-studio-docs/issues",
+                         "seoTags":  [
+                                         "unity",
+                                         "unity3d",
+                                         "localization",
+                                         "i18n",
+                                         "gettext",
+                                         "textmeshpro",
+                                         "uitoolkit",
+                                         "sarif"
+                                     ],
+                         "highlights":  [
+                                            "Includes BOTH UPM package (.zip) and Unity Asset Store (.unitypackage) formats with 100% C# 9.0 source \u0026 zero external DLLs",
+                                            "6 native parsers scanning RFC-4180 CSV, Gettext PO (plurals \u0026 #~ isolation), JSON duplicate keys, Prefab/Scene YAML, UXML, and C#",
+                                            "20 static rules + script-aware pixel-width overflow simulator + 6 reversible Auto-Fixes with unified diff preview",
+                                            "Deterministic Pseudo-Localization generator, loopback-hardened BYOK glossary refiner, and -batchmode SARIF 2.1.0 CI runner"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "PolyglotLocStudio_UPM_v1.0.0.zip",
+                                                      "format":  "Unity Package Manager (UPM) Source Archive",
+                                                      "sizeBytes":  109292,
+                                                      "sha256":  "7F9620A3D03449C8D86CCCE0DE1BD35A947398BBE72F59167ED64DB7C997E99B"
+                                                  },
+                                                  {
+                                                      "fileName":  "PolyglotLocStudio_AssetStore_v1.0.0.unitypackage",
+                                                      "format":  "Unity .unitypackage Import Archive",
+                                                      "sizeBytes":  89757,
+                                                      "sha256":  "98EE6FA6F6E3E5385C04952D8EA7C1E9982F83545305C3AC112B6BD29377A022"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "unity-preflight-build-doctor",
+                         "code":  "UPB-UNITY",
+                         "engine":  "Unity",
+                         "engineLabel":  "Unity 2021.3 LTS - Unity 6",
+                         "category":  "Build \u0026 Asset Hygiene",
+                         "accent":  "#38bdf8",
+                         "accentSecondary":  "#818cf8",
+                         "title":  "Preflight Build \u0026 Asset Doctor (Unity)",
+                         "shortTitle":  "Preflight Build \u0026 Asset Doctor",
+                         "tagline":  "Zero-DLL pure Editor-only Unity build readiness auditor: 24 static checks for .meta GUID collisions, Missing Scripts, .asmdef cycles \u0026 VRAM waste, 6 reversible fixes, and SARIF CI.",
+                         "personalPrice":  39.99,
+                         "studioProPrice":  129.99,
+                         "rulesCount":  24,
+                         "ruleRange":  "UPB-001..UPB-024",
+                         "autoFixCount":  6,
+                         "testsCount":  44,
+                         "verifyBadge":  "Roslyn -warnaserror+ | 44/44 Unit Tests",
+                         "compilerBadge":  "Roslyn csc.exe -langversion:9.0 -warnaserror+ (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "44/44 Executable Roslyn Unit Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (Pure Editor-Only Assembly)",
+                         "editorMenu":  "Tools \u003e Seal Tools \u003e Preflight Build \u0026 Asset Doctor",
+                         "cliCommand":  "Unity -batchmode -quit -projectPath . -executeMethod SealTools.PreflightBuildDoctor.Editor.PreflightBatchRunner.RunFromCommandLine",
+                         "docsUrl":  "https://richdaddycruise.github.io/unity-preflight-build-doctor-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/unity-preflight-build-doctor-docs/issues",
+                         "seoTags":  [
+                                         "unity",
+                                         "unity3d",
+                                         "build-pipeline",
+                                         "guid",
+                                         "asmdef",
+                                         "missing-scripts",
+                                         "sarif",
+                                         "ci-cd"
+                                     ],
+                         "highlights":  [
+                                            "Includes BOTH UPM package (.zip) and Unity Asset Store (.unitypackage) formats with 100% C# 9.0 source \u0026 zero external DLLs",
+                                            "24 static rules auditing .meta GUID collisions, Missing Script YAML, iterative 3-color DFS .asmdef cycles, and unguarded UnityEditor calls",
+                                            "6 deterministic Auto-Fixes with Dry-Run preview and bit-for-bit JSON backup rollback manifests",
+                                            "Automated IPreprocessBuildWithReport Release Build Gate + headless -batchmode HTML/JSON/SARIF 2.1.0 CI exporter"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "PreflightBuildDoctor_UPM_v1.0.0.zip",
+                                                      "format":  "Unity Package Manager (UPM) Source Archive",
+                                                      "sizeBytes":  98765,
+                                                      "sha256":  "F07A9F14BDCD74DE0B7EBB2F4268D77CFE0D19A8846240C220FABEB4BC882927"
+                                                  },
+                                                  {
+                                                      "fileName":  "PreflightBuildDoctor_AssetStore_v1.0.0.unitypackage",
+                                                      "format":  "Unity .unitypackage Import Archive",
+                                                      "sizeBytes":  75926,
+                                                      "sha256":  "F1D3457A810F0277AE1C95708AF30F4570AC2BC7B0E6024E60475498898C00FE"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "unity-schematable-pro",
+                         "code":  "UST-UNITY",
+                         "engine":  "Unity",
+                         "engineLabel":  "Unity 2021.3 LTS - Unity 6",
+                         "category":  "Data \u0026 Game Balance",
+                         "accent":  "#34d399",
+                         "accentSecondary":  "#fbbf24",
+                         "title":  "SchemaTable Pro (Unity)",
+                         "shortTitle":  "SchemaTable Pro",
+                         "tagline":  "Zero-DLL OOXML .xlsx, RFC-4180 CSV \u0026 strict JSON validator, 18-rule cross-table balance auditor, 4 composed auto-fixes, cell-level diff \u0026 typed ScriptableObject codegen.",
+                         "personalPrice":  44.99,
+                         "studioProPrice":  149.99,
+                         "rulesCount":  18,
+                         "ruleRange":  "UST-001..UST-018",
+                         "autoFixCount":  4,
+                         "testsCount":  40,
+                         "verifyBadge":  "Roslyn -warnaserror+ | 40/40 Unit Tests",
+                         "compilerBadge":  "Roslyn csc.exe -langversion:9.0 -warnaserror+ (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "40/40 Executable Roslyn Unit Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (Pure Editor-Only Assembly)",
+                         "editorMenu":  "Tools \u003e SealTools \u003e SchemaTable Pro \u003e Open Validator \u0026 Codegen Window",
+                         "cliCommand":  "Unity -batchmode -quit -projectPath . -executeMethod SealTools.SchemaTablePro.Editor.SchemaTableBatchRunner.RunFromCommandLine",
+                         "docsUrl":  "https://richdaddycruise.github.io/unity-schematable-pro-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/unity-schematable-pro-docs/issues",
+                         "seoTags":  [
+                                         "unity",
+                                         "excel",
+                                         "xlsx",
+                                         "scriptableobject",
+                                         "codegen",
+                                         "game-balance",
+                                         "data-validation",
+                                         "sarif"
+                                     ],
+                         "highlights":  [
+                                            "Includes BOTH UPM package (.zip) and Unity Asset Store (.unitypackage) formats — zero NPOI/EPPlus/ClosedXML DLL conflicts",
+                                            "XXE- and zip-bomb-hardened native OOXML .xlsx reader with CJK furigana (\u003crPh\u003e) stripping, CSV, and strict JSON support",
+                                            "18 cross-table rules (iterative 3-color DFS FK cycles, @AssetGuid checks, NaN/#DIV/0! guards) + 4 composed .bak Auto-Fixes",
+                                            "Cell-level BaselineSnapshot.json visual diff + C# keyword-safe typed ScriptableObject codegen with O(1) TryGetById caches"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "SchemaTablePro_UPM_v1.0.0.zip",
+                                                      "format":  "Unity Package Manager (UPM) Source Archive",
+                                                      "sizeBytes":  117894,
+                                                      "sha256":  "CE19399DBB54F9D6737CBB5F5FE16912833898E856271D24C99E3C603562FFF1"
+                                                  },
+                                                  {
+                                                      "fileName":  "SchemaTablePro_AssetStore_v1.0.0.unitypackage",
+                                                      "format":  "Unity .unitypackage Import Archive",
+                                                      "sizeBytes":  101927,
+                                                      "sha256":  "E37BC882C0C2E63C8CA4D8B68EC17B213D4FA162ECAD2240C297CAF216883CB6"
+                                                  }
+                                              ]
+                     },
+                     {
+                         "id":  "unity-input-ui-doctor",
+                         "code":  "UIU-UNITY",
+                         "engine":  "Unity",
+                         "engineLabel":  "Unity 2021.3 LTS - Unity 6",
+                         "category":  "UI \u0026 Cross-Platform Input",
+                         "accent":  "#818cf8",
+                         "accentSecondary":  "#22d3ee",
+                         "title":  "Input System \u0026 UI Doctor (Unity)",
+                         "shortTitle":  "Input System \u0026 UI Doctor",
+                         "tagline":  "Zero-DLL static auditor \u0026 deterministic auto-fixer for Unity Input System (.inputactions), UGUI/TextMeshPro YAML, and UI Toolkit (.uxml) with Device Glyph Matrix \u0026 SARIF CI.",
+                         "personalPrice":  34.99,
+                         "studioProPrice":  129.99,
+                         "rulesCount":  18,
+                         "ruleRange":  "UIU-001..UIU-018",
+                         "autoFixCount":  5,
+                         "testsCount":  39,
+                         "verifyBadge":  "Roslyn -warnaserror+ | 39/39 Unit Tests",
+                         "compilerBadge":  "Roslyn csc.exe -langversion:9.0 -warnaserror+ (0 Errors / 0 Warnings)",
+                         "testSuiteLabel":  "39/39 Executable Roslyn Unit Tests PASS",
+                         "runtimeFootprint":  "0 Bytes (Pure Editor-Only Assembly)",
+                         "editorMenu":  "Window \u003e Seal Tools \u003e Input System \u0026 UI Doctor",
+                         "cliCommand":  "Unity -batchmode -quit -projectPath . -executeMethod SealTools.InputUIDoctor.Editor.InputUIBatchRunner.RunFromCommandLine",
+                         "docsUrl":  "https://richdaddycruise.github.io/unity-input-ui-doctor-docs/",
+                         "issuesUrl":  "https://github.com/richdaddycruise/unity-input-ui-doctor-docs/issues",
+                         "seoTags":  [
+                                         "unity",
+                                         "input-system",
+                                         "ugui",
+                                         "ui-toolkit",
+                                         "gamepad",
+                                         "steam-deck",
+                                         "raycast",
+                                         "sarif"
+                                     ],
+                         "highlights":  [
+                                            "Includes BOTH UPM package (.zip) and Unity Asset Store (.unitypackage) formats with 100% C# 9.0 source \u0026 zero external DLLs",
+                                            "18 rules across .inputactions (7), UGUI/TMP .prefab/.unity YAML (7), and XXE-hardened UI Toolkit .uxml (4)",
+                                            "Interactive KBM / Gamepad / Touch / XR Device Glyph Coverage Matrix flagging controller \u0026 Steam Deck parity gaps",
+                                            "5 line-safe Auto-Fixes (smart RaycastTarget pruning sparing Button/Slider/Toggle graphics, navigation \u0026 UXML focus repairs)"
+                                        ],
+                         "verifiedArchives":  [
+                                                  {
+                                                      "fileName":  "InputAndUIDoctor_UPM_v1.0.0.zip",
+                                                      "format":  "Unity Package Manager (UPM) Source Archive",
+                                                      "sizeBytes":  92074,
+                                                      "sha256":  "F62574968CD5798E0FEA53ED7C29C158AB0743FCB8BCEC5AF0CC3F56F3399219"
+                                                  },
+                                                  {
+                                                      "fileName":  "InputAndUIDoctor_AssetStore_v1.0.0.unitypackage",
+                                                      "format":  "Unity .unitypackage Import Archive",
+                                                      "sizeBytes":  78436,
+                                                      "sha256":  "C185D308C65B9C7DA741661B496ED0D986252F61400D47AB64C09F365E6D2772"
+                                                  }
+                                              ]
+                     }
+                 ],
+    "bundles":  [
+                    {
+                        "id":  "bundle-ue5-complete-suite",
+                        "code":  "BUNDLE-UE5-8IN1",
+                        "engine":  "UE5",
+                        "engineLabel":  "Unreal Engine 5.4 - 5.9 (8-Plugin Complete Suite)",
+                        "category":  "Flagship Mega-Bundle (8-in-1)",
+                        "accent":  "#38bdf8",
+                        "accentSecondary":  "#f59e0b",
+                        "title":  "UE5 Complete Studio Pipeline Suite (8-in-1)",
+                        "shortTitle":  "UE5 Complete Studio Pipeline Suite",
+                        "tagline":  "All 8 pure Editor-only Unreal Engine 5.4-5.9 static auditors, undoable auto-fixers, live PIE profilers, and headless SARIF 2.1.0 CI/CD quality gates in one unified studio release.",
+                        "personalPrice":  149,
+                        "personalListPrice":  309.92,
+                        "personalDiscountPct":  52,
+                        "studioProPrice":  499,
+                        "studioProListPrice":  1149.92,
+                        "studioProDiscountPct":  57,
+                        "rulesCount":  170,
+                        "autoFixCount":  36,
+                        "testsCount":  199,
+                        "verifyBadge":  "UE 5.9.0 -StrictIncludes | 199/199 Automation Tests",
+                        "compilerBadge":  "All 8 Plugins Verified on UE 5.9.0 -StrictIncludes (0 Errors / 0 Warnings)",
+                        "testSuiteLabel":  "199/199 Real UE 5.9.0 Automation Tests PASS",
+                        "runtimeFootprint":  "0 Bytes (100% Editor-Only Across All 8 Plugins)",
+                        "includedProductIds":  [
+                                                   "ue5-preflight-build-doctor",
+                                                   "ue5-schematable-pro",
+                                                   "ue5-gas-inspector-studio",
+                                                   "ue5-commonui-input-doctor",
+                                                   "ue5-netrep-bandwidth-auditor",
+                                                   "ue5-statetree-inspector-pro",
+                                                   "ue5-pcg-world-perf-guard",
+                                                   "ue5-polyglot-game-loc-studio"
+                                               ],
+                        "highlights":  [
+                                           "All 8 flagship UE 5.4-5.9 Editor plugins: Preflight, SchemaTable Pro, GAS Studio, CommonUI Doctor, NetRep, StateTree Pro, PCG Perf Guard \u0026 Polyglot Loc",
+                                           "170 production static audit rules + 36 atomic undoable Auto-Fixes with 0 bytes of runtime shipping overhead",
+                                           "8 headless CI/CD Commandlets outputting unified GitHub Code Scanning SARIF 2.1.0, JSON, and interactive air-gapped HTML reports",
+                                           "Save 52% on Personal ($149 vs $309.92) or 57% on Studio Pro ($499 vs $1,149.92 — unlimited internal seats \u0026 CI nodes)"
+                                       ],
+                        "fallbackUrl":  "https://richdaddycruise.github.io/preflight-build-doctor-docs/",
+                        "issuesUrl":  "https://github.com/richdaddycruise/preflight-build-doctor-docs/issues"
+                    },
+                    {
+                        "id":  "bundle-unity-complete-suite",
+                        "code":  "BUNDLE-UNITY-4IN1",
+                        "engine":  "Unity",
+                        "engineLabel":  "Unity 2021.3 LTS - Unity 6 (4-Plugin Complete Suite)",
+                        "category":  "Flagship Mega-Bundle (4-in-1)",
+                        "accent":  "#a78bfa",
+                        "accentSecondary":  "#34d399",
+                        "title":  "Unity Complete Studio Pipeline Suite (4-in-1)",
+                        "shortTitle":  "Unity Complete Studio Pipeline Suite",
+                        "tagline":  "All 4 zero-DLL pure Editor-only Unity 2021.3-Unity 6 static auditors, reversible auto-fixers, ScriptableObject codegen \u0026 headless SARIF 2.1.0 CI gates (both UPM .zip \u0026 .unitypackage).",
+                        "personalPrice":  99,
+                        "personalListPrice":  159.96,
+                        "personalDiscountPct":  38,
+                        "studioProPrice":  299,
+                        "studioProListPrice":  529.96,
+                        "studioProDiscountPct":  43,
+                        "rulesCount":  80,
+                        "autoFixCount":  21,
+                        "testsCount":  167,
+                        "verifyBadge":  "Roslyn -warnaserror+ | 167/167 Unit Tests",
+                        "compilerBadge":  "All 4 Packages Verified with Roslyn csc.exe -warnaserror+ (0 Errors / 0 Warnings)",
+                        "testSuiteLabel":  "167/167 Executable Roslyn Unit Tests PASS",
+                        "runtimeFootprint":  "0 Bytes (Pure Editor-Only Assemblies, Zero External DLLs)",
+                        "includedProductIds":  [
+                                                   "unity-polyglot-loc-studio",
+                                                   "unity-preflight-build-doctor",
+                                                   "unity-schematable-pro",
+                                                   "unity-input-ui-doctor"
+                                               ],
+                        "highlights":  [
+                                           "All 4 pure C# 9.0 zero-DLL Unity Editor packages: Preflight Build Doctor, SchemaTable Pro, Input System \u0026 UI Doctor, and Polyglot Loc Studio",
+                                           "Includes all 8 verified distribution archives: 4 UPM packages (.zip) + 4 Unity Asset Store (.unitypackage) archives",
+                                           "80 static audit rules + 21 reversible Auto-Fixes with unified diff previews and JSON/bak rollback safety",
+                                           "Save 38% on Personal ($99 vs $159.96) or 43% on Studio Pro ($299 vs $529.96 — unlimited internal seats \u0026 CI nodes)"
+                                       ],
+                        "fallbackUrl":  "https://richdaddycruise.github.io/unity-polyglot-loc-studio-docs/",
+                        "issuesUrl":  "https://github.com/richdaddycruise/unity-preflight-build-doctor-docs/issues"
+                    }
+                ],
+    "crossEngineOffer":  {
+                             "id":  "offer-cross-engine-ultimate-12in1",
+                             "code":  "ULTIMATE-12IN1",
+                             "title":  "Cross-Engine Ultimate Studio Pipeline Suite (12-in-1)",
+                             "tagline":  "Every UE 5.4-5.9 and Unity 2021.3-Unity 6 static auditor, auto-fixer, profiler, and SARIF 2.1.0 CI gate (250 static rules, 57 safe auto-fixes, 366 automated tests) for multi-engine studios.",
+                             "personalPrice":  199,
+                             "personalListPrice":  469.88,
+                             "personalDiscountPct":  58,
+                             "studioProPrice":  699,
+                             "studioProListPrice":  1679.88,
+                             "studioProDiscountPct":  58,
+                             "rulesCount":  250,
+                             "autoFixCount":  57,
+                             "testsCount":  366,
+                             "deliveryNote":  "Delivered on Gumroad / Itch.io by attaching both Bundle_UE5_CompleteStudioPipelineSuite_8in1_v1.0.0.zip and Bundle_Unity_CompleteStudioPipelineSuite_4in1_v1.0.0.zip to the 12-in-1 tier."
+                         }
+}
